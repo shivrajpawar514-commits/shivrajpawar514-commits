@@ -1,225 +1,136 @@
 <p align="center">
-  <img src="assets/hero.svg" alt="Shivraj Singh Panwar - AI/ML Engineer & Full-Stack Developer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:05050e,45:0c1026,100:ff007f&height=210&section=header&text=SHIVRAJ%20SINGH%20PANWAR&fontSize=42&fontColor=00f0ff&fontAlignY=44&desc=%E2%9A%A1%20AI%2FML%20ENGINEER%20%2F%2F%20QUANTUM%20DEVSECOPS%20%2F%2F%20FULL-STACK%20ARCHITECT&descSize=15&descAlignY=69&descColor=ffe600" width="100%" alt="Cyberpunk Banner" />
 </p>
 
 <p align="center">
-  <img src="assets/metrics-bar.svg" alt="Shivraj Singh Panwar Key Metrics" width="100%" />
+  <a href="https://github.com/shivrajpawar514-commits">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=00F0FF&background=05050E00&center=true&vCenter=true&multiline=false&width=750&height=45&lines=%E2%9A%A1+Architecting+Applied+AI%2FML+Models+%26+Deep+Learning;%F0%9F%94%90+Engineering+Quantum-Aware+Cloud+DevSecOps;%F0%9F%9A%80+Deploying+High-Throughput+Microservices+%26+APIs;%F0%9F%A7%A0+Explainable+AI+(SHAP)+%7C+Dynamic+Risk+Scoring+(URS)" alt="Shivraj Cyberpunk Typing Terminal" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="assets/cyber-terminal.svg" alt="Shivraj Cyber Terminal HUD" width="100%" />
 </p>
 
 ---
 
-### ✦ Professional Profile &amp; Mission
+### 📡 SYSTEM TELEMETRY &amp; OPERATIONAL STATUS
 
-I am an **AI/ML Engineer and Software Developer** currently pursuing my **B.Tech in Computer Science and Engineering (Artificial Intelligence and Machine Learning)** at **D. Y. Patil International University (DYPIU)**, Pune (2023 – 2027).
-
-My technical journey centers on transforming statistical models and machine learning algorithms into resilient, production-ready systems. Through both applied academic research and software engineering internships, I specialize in:
-
-- **Applied Machine Learning & Predictive Modeling**: Engineering classification, regression, and ranking platforms with ensemble methods (XGBoost, Random Forest), deep learning pipelines, and Game-Theoretic Explainable AI (SHAP).
-- **Quantum-Aware DevSecOps & Cloud Telemetry**: Leading research into automated behavioral anomaly detection, microservices-based telemetry ingestion (Prometheus / Node Exporter), and real-time Adaptive Unified Risk Scoring (URS).
-- **Production APIs & Microservices**: Building high-throughput, low-latency REST and WebSocket services using FastAPI, Flask, and Docker containerization.
-- **Modern Full-Stack Interfaces**: Designing high-performance dashboards and interactive web applications utilizing React.js, Next.js, and Streamlit.
-- **End-to-End MLOps**: Implementing continuous integration, model registries with MLflow, data version control with DVC, and automated testing suites.
+```yaml
+[NODE_IDENTITY]     : Shivraj Singh Panwar (Alias: @shivrajpawar514-commits)
+[LOCATION_UPLINK]   : Pune, Maharashtra, India // DYPIU (2023 - 2027)
+[SPECIALIZATION]    : Applied Machine Learning, Quantum-Aware Cloud Security, DevSecOps
+[SYSTEM_HEALTH]     : 100% OPERATIONAL // ACCEPTING RESEARCH & SWE OPPORTUNITIES
+[DEPLOYED_STACK]    : Python • C++ • PyTorch • FastAPI • Docker • Prometheus • React
+```
 
 ---
 
-### 🏛️ Verified Research &amp; Industry Experience
+### 🕹️ NEURAL ARSENAL &amp; TECH STACK
+
+<p align="center">
+  <b>CORE LANGUAGES &amp; RUNTIMES</b><br>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,cpp,c,ts,js,bash&theme=dark" alt="Languages" />
+  </a>
+</p>
+
+<p align="center">
+  <b>MACHINE LEARNING, DATA &amp; AI ENGINES</b><br>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,scikitlearn,opencv,mongodb,postgres&theme=dark" alt="AI Stack" />
+  </a>
+</p>
+
+<p align="center">
+  <b>CLOUD, DEVOPS &amp; TELEMETRY HARNESS</b><br>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=docker,githubactions,linux,prometheus,grafana,postman&theme=dark" alt="DevOps Stack" />
+  </a>
+</p>
+
+<p align="center">
+  <b>MODERN FRONTEND &amp; UI SYSTEMS</b><br>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,figma&theme=dark" alt="Frontend Stack" />
+  </a>
+</p>
+
+---
+
+### 📊 CYBER HUD // REAL-TIME GITHUB TELEMETRY
+
+<p align="center">
+  <a href="https://github.com/shivrajpawar514-commits">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=shivrajpawar514-commits&theme=radical&background=05050e&border=00f0ff&stroke=00f0ff&ring=ff007f&fire=ffe600&currStreakLabel=00f0ff&sideNums=ffffff&sideLabels=ff007f&dates=ffe600" alt="Cyberpunk Streak Stats" width="49%" />
+    <img src="https://github-readme-stats.vercel.app/api?username=shivrajpawar514-commits&show_icons=true&theme=radical&bg_color=05050e&title_color=00f0ff&text_color=ffffff&icon_color=ffe600&border_color=00f0ff&border_radius=8" alt="Cyberpunk GitHub Stats" width="49%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/shivrajpawar514-commits">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivrajpawar514-commits&layout=compact&theme=radical&bg_color=05050e&title_color=00f0ff&text_color=ffffff&border_color=00f0ff&border_radius=8&langs_count=8" alt="Cyberpunk Top Languages" width="60%" />
+  </a>
+</p>
+
+---
+
+### 🐍 CONTRIBUTION GRID ARCADE // NEON SNAKE
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/shivrajpawar514-commits/shivrajpawar514-commits/output/assets/github-contribution-grid-snake-dark.svg" alt="Cyberpunk Neon Contribution Snake" width="100%" />
+</p>
+
+---
+
+### 🛸 FEATURED CYBER-DEPLOYMENTS
 
 <table>
   <thead>
-    <tr style="border-bottom: 2px solid #701A3D;">
-      <th align="left">Organization &amp; Mentorship</th>
-      <th align="left">Role &amp; Focus Area</th>
-      <th align="center">Duration</th>
-      <th align="left">Key Contributions &amp; Architectural Impact</th>
+    <tr style="border-bottom: 2px solid #00f0ff;">
+      <th align="left" width="35%">MODULE // REPOSITORY</th>
+      <th align="left" width="45%">SYSTEM ARCHITECTURE &amp; CAPABILITIES</th>
+      <th align="center" width="20%">SECURITY STATUS</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>
-        <b>SRM University-AP</b><br>
-        <i>Dept. of Computer Science &amp; Engineering</i><br>
-        Mentored by Dr. Varsha Sambhaje
+        <b><a href="https://github.com/shivrajpawar514-commits/Adaptive-AI-driven-Quantum-Aware-devsecops-Framework">⚡ Adaptive AI DevSecOps Framework</a></b><br>
+        <sub>Research Pipeline &amp; Behavioral Anomaly Scorer</sub>
       </td>
       <td>
-        <b>AI / ML Research Intern Lead</b><br>
-        <code>Cloud Security &amp; DevSecOps</code>
+        Ingests real-time host/network telemetry via <b>Prometheus &amp; Node Exporter</b> into MongoDB. Trains predictive ML models for dynamic <b>Unified Risk Score (URS)</b> forecasting and automated policy mitigations.
       </td>
       <td align="center">
-        <code>May 2026 – Jul 2026</code>
-      </td>
-      <td>
-        • Architected a modular microservices pipeline for an <b>Adaptive AI-Driven Quantum-Aware DevSecOps Framework</b>.<br>
-        • Ingested real-time host and network telemetry via <b>Prometheus &amp; Node Exporter</b> into MongoDB.<br>
-        • Trained ML models for behavioral anomaly detection and dynamic <b>Unified Risk Score (URS)</b> forecasting.<br>
-        • Built an automated policy mitigation simulator and a centralized <b>React.js</b> real-time visualization dashboard.
+        <code>[STATUS: ARMED]</code><br>
+        <code>Python • MLOps</code>
       </td>
     </tr>
     <tr>
       <td>
-        <b>Radhakrishna Web Solution</b><br>
-        <i>Software Engineering</i>
+        <b><a href="https://github.com/shivrajpawar514-commits/winning-predictor">🎯 Winning Predictor</a></b><br>
+        <sub>Predictive Machine Learning Engine</sub>
       </td>
       <td>
-        <b>Full Stack Developer Intern</b><br>
-        <code>Backend &amp; Algorithm Design</code>
+        Statistical machine learning model that forecasts match trajectories and winning probabilities utilizing multi-feature statistical ranking and feature extraction.
       </td>
       <td align="center">
-        <code>May 2025 – Jul 2025</code>
-      </td>
-      <td>
-        • Designed and optimized high-performance backend modules in <b>C++ and Python</b>.<br>
-        • Implemented optimized data structures and algorithms, reducing compute overhead and latency.<br>
-        • Collaborated across cross-functional engineering teams to harden application reliability and deployment speed.
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-#### 📜 Verified Certifications &amp; Credentials
-- 🎓 **Retrieval-Augmented Generation (RAG) with Embeddings &amp; Vector Databases** — Scrimba &amp; Coursera  
-  *Credential ID: [`Y5OMV0KUR4Y3`](https://coursera.org/verify/Y5OMV0KUR4Y3)*
-- 👁️ **Computer Vision** — Kaggle Certification of Completion  
-  *Authorized by Ryan Holbrook &amp; Alexis Cook (Issued Nov 16, 2025)*
-
----
-
-### 🚀 Selected Real-World Engineering Projects
-
-<table>
-  <thead>
-    <tr style="border-bottom: 2px solid #701A3D;">
-      <th width="32%" align="left">Project &amp; Repository</th>
-      <th width="48%" align="left">Architecture &amp; Problem Solved</th>
-      <th width="20%" align="left">Core Stack</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>
-        <b><a href="https://github.com/shivrajpawar514-commits/Adaptive-AI-driven-Quantum-Aware-devsecops-Framework">Adaptive AI DevSecOps Framework</a></b><br>
-        <sub>Research Pipeline &amp; Anomaly Engine</sub>
-      </td>
-      <td>
-        Addresses critical gaps in traditional cloud security—such as delayed incident triage and static risk models—by combining continuous Prometheus telemetry ingestion, ML behavioral anomaly classifiers, automated attack simulation, and adaptive risk trend mitigation.
-      </td>
-      <td>
-        <code>Python</code><br>
-        <code>DevSecOps</code><br>
-        <code>Prometheus</code><br>
-        <code>MongoDB</code><br>
-        <code>React.js</code>
+        <code>[STATUS: ONLINE]</code><br>
+        <code>ML • Python</code>
       </td>
     </tr>
     <tr>
       <td>
-        <b><a href="https://github.com/shivrajpawar514-commits/winning-predictor">Winning Predictor</a></b><br>
-        <sub>IPL Real-Time Match Analytics Platform</sub>
+        <b><a href="https://github.com/shivrajpawar514-commits">🛡️ Quantum Telemetry Dashboard</a></b><br>
+        <sub>Real-Time Security UI</sub>
       </td>
       <td>
-        Enterprise-grade ML system estimating live 2nd innings win probabilities and 1st innings score targets. Features Explainable AI (SHAP) feature attribution, What-If scenario simulations, a production FastAPI REST backend, and an interactive Streamlit UI.
+        Reactive <b>React.js / Next.js</b> frontend streaming real-time cloud vulnerability telemetry and anomalous behavioral alerts with microsecond responsiveness.
       </td>
-      <td>
-        <code>Python</code><br>
-        <code>Random Forest</code><br>
-        <code>XGBoost</code><br>
-        <code>FastAPI</code><br>
-        <code>Docker</code>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <b><a href="https://github.com/shivrajpawar514-commits/Rag-Chatbot">Rag-Chatbot</a></b><br>
-        <sub>Academic Knowledge Retrieval &amp; Q&amp;A Engine</sub>
-      </td>
-      <td>
-        Production-grade Retrieval-Augmented Generation (RAG) dashboard answering queries over unstructured academic and research documents using hybrid semantic + keyword search, ChromaDB vector indexing, and Sentence-Transformers embeddings.
-      </td>
-      <td>
-        <code>Google Gemini</code><br>
-        <code>LangChain</code><br>
-        <code>ChromaDB</code><br>
-        <code>FastAPI</code><br>
-        <code>Docker</code>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <b><a href="https://github.com/shivrajpawar514-commits/Telecom-customer-churn-Pipeline">Telecom Churn MLOps Pipeline</a></b><br>
-        <sub>End-to-End MLOps &amp; Automated Pipeline</sub>
-      </td>
-      <td>
-        Continuous lifecycle MLOps system featuring version-controlled data pipelines (DVC), model registry (MLflow), automated drift monitoring, real-time prediction REST endpoints, and containerized deployment via GitHub Actions CI/CD.
-      </td>
-      <td>
-        <code>MLOps</code><br>
-        <code>MLflow</code><br>
-        <code>DVC</code><br>
-        <code>FastAPI</code><br>
-        <code>Docker</code>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <b><a href="https://github.com/shivrajpawar514-commits/CollabAI">CollabAI</a></b><br>
-        <sub>Autonomous Workspace &amp; AI Lab</sub>
-      </td>
-      <td>
-        Next-generation collaborative platform featuring real-time WebSockets, multi-provider LLM fallback matrix (Gemini / Groq / Ollama), Prometheus latency telemetry, and autonomous agent orchestration.
-      </td>
-      <td>
-        <code>Next.js 14</code><br>
-        <code>FastAPI</code><br>
-        <code>WebSockets</code><br>
-        <code>Prometheus</code><br>
-        <code>Docker</code>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <b><a href="https://github.com/shivrajpawar514-commits/Flight-prediction-system">AeroPulse AI</a></b><br>
-        <sub>Flight Price Prediction &amp; Market Intelligence</sub>
-      </td>
-      <td>
-        Multi-model stacking ensemble integrating Game-Theoretic SHAP interpretability, TOPSIS multi-criteria decision making, 2D Pareto Optimal Trade-Off frontier, and real-time sensitivity simulations within a cyber-aviation glassmorphism UI.
-      </td>
-      <td>
-        <code>Scikit-learn</code><br>
-        <code>Stacking Models</code><br>
-        <code>Flask</code><br>
-        <code>SHAP (XAI)</code><br>
-        <code>Matplotlib</code>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <b><a href="https://github.com/shivrajpawar514-commits/resume-scorer-app">Resume Scorer &amp; ATS Analytics</a></b><br>
-        <sub>Diagnostic NLP &amp; Quantifiable Scorer</sub>
-      </td>
-      <td>
-        Advanced NLP parser using spaCy, TF-IDF semantic embeddings, Google X-Y-Z formula diagnostics, and interactive 5D radar visualizations to provide quantifiable feedback on resume-job alignment.
-      </td>
-      <td>
-        <code>Python</code><br>
-        <code>NLP (spaCy)</code><br>
-        <code>TF-IDF</code><br>
-        <code>FastAPI</code><br>
-        <code>Streamlit</code>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <b><a href="https://github.com/shivrajpawar514-commits/Cineflix---Movie-ticket-booking-and-management-system">CineFlix Management System</a></b><br>
-        <sub>Ticket Booking &amp; SLA Case Visualizer</sub>
-      </td>
-      <td>
-        Dual-portal booking system supporting Customer reservations and Agent administration. Includes seat allocation algorithms, case lifecycle tracking, and interactive SLA simulation for urgency escalations.
-      </td>
-      <td>
-        <code>React.js</code><br>
-        <code>JavaScript</code><br>
-        <code>State Flow</code><br>
-        <code>SLA Visualizer</code><br>
-        <code>Git</code>
+      <td align="center">
+        <code>[STATUS: OPTIMAL]</code><br>
+        <code>React • REST</code>
       </td>
     </tr>
   </tbody>
@@ -227,113 +138,35 @@ My technical journey centers on transforming statistical models and machine lear
 
 ---
 
-### ⚡ Verified Technical Skills &amp; Stack
+### 🏛️ RESEARCH &amp; INDUSTRY LOG
 
-<table>
-  <tr>
-    <td width="22%" style="background-color: #190B12;"><b>Languages</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Python-10070C?style=flat-square&logo=python&logoColor=E5B5C7" alt="Python" />
-      <img src="https://img.shields.io/badge/C++-10070C?style=flat-square&logo=cplusplus&logoColor=E5B5C7" alt="C++" />
-      <img src="https://img.shields.io/badge/JavaScript_ES6+-10070C?style=flat-square&logo=javascript&logoColor=E5B5C7" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/TypeScript-10070C?style=flat-square&logo=typescript&logoColor=E5B5C7" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/SQL-10070C?style=flat-square&logo=sqlite&logoColor=E5B5C7" alt="SQL" />
-      <img src="https://img.shields.io/badge/Shell_/_Bash-10070C?style=flat-square&logo=gnubash&logoColor=E5B5C7" alt="Shell" />
-    </td>
-  </tr>
-  <tr>
-    <td width="22%" style="background-color: #190B12;"><b>Machine Learning &amp; AI</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Scikit--Learn-451126?style=flat-square&logo=scikitlearn&logoColor=F8F0F3" alt="Scikit-learn" />
-      <img src="https://img.shields.io/badge/XGBoost-451126?style=flat-square&logo=xgboost&logoColor=F8F0F3" alt="XGBoost" />
-      <img src="https://img.shields.io/badge/Random_Forest-451126?style=flat-square&logo=databricks&logoColor=F8F0F3" alt="Random Forest" />
-      <img src="https://img.shields.io/badge/RAG_Architectures-451126?style=flat-square&logoColor=F8F0F3" alt="RAG" />
-      <img src="https://img.shields.io/badge/Google_Gemini_API-451126?style=flat-square&logo=google&logoColor=F8F0F3" alt="Gemini API" />
-      <img src="https://img.shields.io/badge/LangChain-451126?style=flat-square&logo=chainlink&logoColor=F8F0F3" alt="LangChain" />
-      <img src="https://img.shields.io/badge/Explainable_AI_(SHAP)-451126?style=flat-square&logoColor=F8F0F3" alt="SHAP" />
-      <img src="https://img.shields.io/badge/NLP_(spaCy)-451126?style=flat-square&logo=spacy&logoColor=F8F0F3" alt="spaCy" />
-      <img src="https://img.shields.io/badge/Computer_Vision-451126?style=flat-square&logo=opencv&logoColor=F8F0F3" alt="Computer Vision" />
-    </td>
-  </tr>
-  <tr>
-    <td width="22%" style="background-color: #190B12;"><b>Backend &amp; MLOps</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/FastAPI-701A3D?style=flat-square&logo=fastapi&logoColor=FFFFFF" alt="FastAPI" />
-      <img src="https://img.shields.io/badge/Flask-701A3D?style=flat-square&logo=flask&logoColor=FFFFFF" alt="Flask" />
-      <img src="https://img.shields.io/badge/MLflow-701A3D?style=flat-square&logo=mlflow&logoColor=FFFFFF" alt="MLflow" />
-      <img src="https://img.shields.io/badge/DVC-701A3D?style=flat-square&logo=dvc&logoColor=FFFFFF" alt="DVC" />
-      <img src="https://img.shields.io/badge/Prometheus-701A3D?style=flat-square&logo=prometheus&logoColor=FFFFFF" alt="Prometheus" />
-      <img src="https://img.shields.io/badge/Docker-701A3D?style=flat-square&logo=docker&logoColor=FFFFFF" alt="Docker" />
-      <img src="https://img.shields.io/badge/GitHub_Actions-701A3D?style=flat-square&logo=githubactions&logoColor=FFFFFF" alt="GitHub Actions" />
-    </td>
-  </tr>
-  <tr>
-    <td width="22%" style="background-color: #190B12;"><b>Frontend &amp; UI</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/React.js-451126?style=flat-square&logo=react&logoColor=E5B5C7" alt="React" />
-      <img src="https://img.shields.io/badge/Next.js_14-451126?style=flat-square&logo=nextdotjs&logoColor=E5B5C7" alt="Next.js" />
-      <img src="https://img.shields.io/badge/Streamlit-451126?style=flat-square&logo=streamlit&logoColor=E5B5C7" alt="Streamlit" />
-      <img src="https://img.shields.io/badge/HTML5-451126?style=flat-square&logo=html5&logoColor=E5B5C7" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-451126?style=flat-square&logo=css3&logoColor=E5B5C7" alt="CSS3" />
-      <img src="https://img.shields.io/badge/Plotly-451126?style=flat-square&logo=plotly&logoColor=E5B5C7" alt="Plotly" />
-    </td>
-  </tr>
-  <tr>
-    <td width="22%" style="background-color: #190B12;"><b>Data &amp; Vector Stores</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/MongoDB-10070C?style=flat-square&logo=mongodb&logoColor=C77B9B" alt="MongoDB" />
-      <img src="https://img.shields.io/badge/ChromaDB-10070C?style=flat-square&logoColor=C77B9B" alt="ChromaDB" />
-      <img src="https://img.shields.io/badge/Pandas-10070C?style=flat-square&logo=pandas&logoColor=C77B9B" alt="Pandas" />
-      <img src="https://img.shields.io/badge/NumPy-10070C?style=flat-square&logo=numpy&logoColor=C77B9B" alt="NumPy" />
-    </td>
-  </tr>
-</table>
+- 🔬 **AI/ML Research Intern Lead** — *SRM University-AP (Mentored by Dr. Varsha Sambhaje)*  
+  `May 2026 – Jul 2026`  
+  *Architected modular microservices pipeline for Adaptive AI-Driven Quantum-Aware DevSecOps. Built automated mitigation simulator and real-time React telemetry dashboard.*
+- 💻 **Full Stack Developer Intern** — *Radhakrishna Web Solution*  
+  `May 2025 – Jul 2025`  
+  *Designed and optimized high-throughput backend modules in C++ and Python. Cut latency with optimized data structures and algorithms.*
 
 ---
 
-### 📊 Genuine GitHub Contribution Telemetry
-
-<p align="center">
-  <img src="assets/heatmap.svg" alt="Shivraj Singh Panwar GitHub Contribution Heatmap" width="100%" />
-</p>
-
----
-
-### 📈 Codebase &amp; Language Architecture
-
-<p align="center">
-  <img src="assets/languages-card.svg" alt="Shivraj Singh Panwar Verified Languages Breakdown" width="100%" />
-</p>
-
----
-
-### 🌐 Verified Professional &amp; Academic Profiles
+### 🌐 SECURE UPLINK FREQUENCIES
 
 <div align="center">
   <a href="https://github.com/shivrajpawar514-commits">
-    <img src="https://img.shields.io/badge/GitHub-shivrajpawar514--commits-190B12?style=for-the-badge&logo=github&logoColor=E5B5C7&labelColor=10070C" alt="GitHub Profile" />
+    <img src="https://img.shields.io/badge/GITHUB-00f0ff?style=for-the-badge&logo=github&logoColor=05050e&labelColor=05050e" alt="GitHub Uplink" />
   </a>
   &nbsp;
   <a href="mailto:shivrajpawar514@gmail.com">
-    <img src="https://img.shields.io/badge/Personal_Email-shivrajpawar514@gmail.com-451126?style=for-the-badge&logo=gmail&logoColor=F8F0F3&labelColor=190B12" alt="Personal Email" />
+    <img src="https://img.shields.io/badge/EMAIL_UPLINK-ff007f?style=for-the-badge&logo=gmail&logoColor=ffffff&labelColor=05050e" alt="Email Uplink" />
   </a>
   &nbsp;
   <a href="mailto:20230802191@dypiu.ac.in">
-    <img src="https://img.shields.io/badge/Academic_Email-20230802191@dypiu.ac.in-701A3D?style=for-the-badge&logo=googleclassroom&logoColor=FFFFFF&labelColor=190B12" alt="Academic Email" />
+    <img src="https://img.shields.io/badge/ACADEMIC_NET-ffe600?style=for-the-badge&logo=googleclassroom&logoColor=05050e&labelColor=05050e" alt="Academic Net" />
   </a>
 </div>
 
 <br>
 
-<div align="center">
-  <sub>🎓 <b>D. Y. Patil International University</b>, Akurdi, Pune • B.Tech CSE (AI &amp; ML) 2023–2027</sub><br>
-  <sub>📍 Pune, Maharashtra, India • Open for AI/ML Engineering &amp; Research Opportunities</sub>
-</div>
-
-<br>
-
----
-
 <p align="center">
-  <img src="assets/footer.svg" alt="Shivraj Singh Panwar Minimal Animated SVG Footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:05050e,50:0c1026,100:00f0ff&height=30&section=footer" width="100%" alt="Cyberpunk Footer Bar" />
 </p>
