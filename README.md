@@ -78,7 +78,7 @@
 ### 🐍 CONTRIBUTION GRID ARCADE // NEON SNAKE
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shivrajpawar514-commits/shivrajpawar514-commits/output/assets/github-contribution-grid-snake-dark.svg" alt="Cyberpunk Neon Contribution Snake" width="100%" />
+  <img src="https://raw.githubusercontent.com/shivrajpawar514-commits/shivrajpawar514-commits/output/github-contribution-grid-snake-dark.svg" alt="Cyberpunk Neon Contribution Snake" width="100%" />
 </p>
 
 ---
