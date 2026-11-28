@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/hero.svg" alt="Shivraj Singh Panwar - AI/ML Engineer & Full-Stack Developer" width="100%" />
+  <img src="https://raw.githubusercontent.com/shivrajpawar514-commits/shivrajpawar514-commits/main/assets/hero.svg" alt="Shivraj Singh Panwar - AI/ML Engineer & Full-Stack Developer" width="100%" />
 </p>
 
 <p align="center">
-  <img src="assets/metrics-bar.svg" alt="Shivraj Singh Panwar Key Metrics" width="100%" />
+  <img src="https://raw.githubusercontent.com/shivrajpawar514-commits/shivrajpawar514-commits/main/assets/metrics-bar.svg" alt="Shivraj Singh Panwar Key Metrics" width="100%" />
 </p>
 
 ---
@@ -369,7 +369,7 @@ My technical journey centers on transforming statistical models and machine lear
 ### 📊 Genuine GitHub Contribution Telemetry
 
 <p align="center">
-  <img src="assets/heatmap.svg" alt="Shivraj Singh Panwar GitHub Contribution Heatmap" width="100%" />
+  <img src="https://raw.githubusercontent.com/shivrajpawar514-commits/shivrajpawar514-commits/main/assets/heatmap.svg" alt="Shivraj Singh Panwar GitHub Contribution Heatmap" width="100%" />
 </p>
 
 ---
@@ -377,7 +377,7 @@ My technical journey centers on transforming statistical models and machine lear
 ### 📈 Codebase &amp; Language Architecture
 
 <p align="center">
-  <img src="assets/languages-card.svg" alt="Shivraj Singh Panwar Verified Languages Breakdown" width="100%" />
+  <img src="https://raw.githubusercontent.com/shivrajpawar514-commits/shivrajpawar514-commits/main/assets/languages-card.svg" alt="Shivraj Singh Panwar Verified Languages Breakdown" width="100%" />
 </p>
 
 ---
@@ -410,5 +410,5 @@ My technical journey centers on transforming statistical models and machine lear
 ---
 
 <p align="center">
-  <img src="assets/footer.svg" alt="Shivraj Singh Panwar Minimal Animated SVG Footer" width="100%" />
+  <img src="https://raw.githubusercontent.com/shivrajpawar514-commits/shivrajpawar514-commits/main/assets/footer.svg" alt="Shivraj Singh Panwar Minimal Animated SVG Footer" width="100%" />
 </p>
