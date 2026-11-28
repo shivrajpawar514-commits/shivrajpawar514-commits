@@ -24,7 +24,7 @@ My technical journey centers on transforming statistical models and machine lear
 
 ---
 
-### 🏛️ Verified Research &amp; Industry Experience
+### 💼 Work Experience &amp; Research Leadership
 
 <table>
   <thead>
@@ -76,6 +76,16 @@ My technical journey centers on transforming statistical models and machine lear
     </tr>
   </tbody>
 </table>
+
+---
+
+### 🔭 Current Work &amp; Engineering Focus
+
+- 🛡️ **DevSecOps &amp; SOAR Orchestration**: Advancing the **Adaptive AI-Driven Quantum-Aware DevSecOps Framework** with closed-loop automated mitigations, deterministic multi-factor playbook optimization, and real-time Prometheus telemetry.
+- 🤖 **Autonomous AI Agent Architectures**: Engineering **Nexus (v1.0)**, an autonomous self-learning agent with multi-step plan generation, typed tool execution layers, verbal reinforcement learning reflection loops, and persistent skill accretion.
+- 🏥 **Edge &amp; Clinical Decision Support AI**: Building **CareLens**, an edge-native clinical visual safety auditing prototype leveraging **Gemma 4 Vision** and deterministic safety rules to extract vital signs and audit ICU patient monitors.
+- 👁️ **High-Throughput Computer Vision**: Scaling **VisionX**, a real-time multi-stream object detection and tracking platform powered by YOLOv8/v11, ByteTrack, ONNX Runtime FP16/INT8 inference, and FastAPI streaming.
+- 🚀 **Continuous Lifecycle MLOps**: Hardening end-to-end reproducible pipelines with DVC data versioning, MLflow experiment tracking, automated drift monitoring, and zero-downtime containerized deployments.
 
 #### 📜 Verified Certifications &amp; Credentials
 - 🎓 **Retrieval-Augmented Generation (RAG) with Embeddings &amp; Vector Databases** — Scrimba &amp; Coursera  
@@ -194,7 +204,7 @@ My technical journey centers on transforming statistical models and machine lear
     </tr>
     <tr>
       <td>
-        <b><a href="https://github.com/shivrajpawar514-commits/seekr-search-engine">Seekr — Privacy Search Engine</a></b><br>
+        <b><a href="https://github.com/shivrajpawar514-commits/Seekr---Privacy-Focused-search-engine">Seekr — Privacy Search Engine</a></b><br>
         <sub>Zero-Knowledge Intelligent Search</sub>
       </td>
       <td>

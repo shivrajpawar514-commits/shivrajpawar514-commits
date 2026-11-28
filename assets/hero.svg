@@ -158,7 +158,7 @@
     <!-- Item 2: Core Focus -->
     <g transform="translate(245, 0)">
       <text x="0" y="0" fill="#A37385" font-weight="500">CORE FOCUS</text>
-      <text x="0" y="18" fill="#F8F0F3" font-weight="600">Quantum DevSecOps &amp; RAG</text>
+      <text x="0" y="18" fill="#F8F0F3" font-weight="600">DevSecOps • Agents • Vision</text>
     </g>
 
     <!-- Separator -->
@@ -167,7 +167,7 @@
     <!-- Item 3: Public Repos -->
     <g transform="translate(505, 0)">
       <text x="0" y="0" fill="#A37385" font-weight="500">TELEMETRY</text>
-      <text x="0" y="18" fill="#F8F0F3" font-weight="600">11 Repos  •  295 Commits</text>
+      <text x="0" y="18" fill="#F8F0F3" font-weight="600">14 Repos  •  300+ Commits</text>
     </g>
 
     <!-- Separator -->
